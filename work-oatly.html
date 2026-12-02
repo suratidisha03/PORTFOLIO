@@ -77,6 +77,7 @@
         <a href="#results">07 Simulated Results</a>
         <a href="#meant">08 Finding &amp; Decision</a>
         <a href="#limits">09 Limitations</a>
+        <a href="#tools">10 Tools &amp; Method</a>
       </nav>
       <div>
         <div class="pr">
@@ -150,9 +151,11 @@
             <div class="finding-metric"><div class="num">$3.03</div><div class="lbl">per search, brand search (cheapest)</div></div>
           </div></div>
           <div class="gallery-grid" style="grid-template-columns:repeat(1,1fr); margin-top:24px;"><div class="g-tile"><div class="g-cover frame" style="padding-top:56.25%"><img src="oatly-chart-cps.jpg" alt="Bar chart of cost per store search by ad version; brand search cheapest at $3.03, Reels most expensive" ></div><div class="g-meta">Cost per store search by ad · simulated</div></div></div>
+          <div class="body" style="margin-top:20px;"><p>Brand search cost $3.03 per search and the café-latte Reel $25.77, an 8.5x gap, which is expected at the top of the funnel. Checked against the rules set before launch, 3 of 9 ad versions missed: the café-latte hook (20.7% hook rate vs a 25% target), the taste static (0.9% link click rate vs 1.0%) and category search (5.0% click rate vs 6%).</p></div>
           <div class="gallery-grid" style="grid-template-columns:1fr; margin-top:24px;"><div class="g-tile"><div class="g-cover frame" style="padding-top:56.21%"><img src="oatly-chart-ad02.jpg" alt="Line chart: how-to message B stays cheaper per landing-page view than taste message A" ></div><div class="g-meta">AD-02: how-to 15% cheaper per landing view, called end of week 3</div></div><div class="g-tile" style="max-width:620px;"><div class="g-cover frame" style="padding-top:75%"><img src="oatly-chart-hook.jpg" alt="Bar chart: Hook B 26.6% vs Hook A 20.7% hook rate against a 25% target" ></div><div class="g-meta">AD-01: black card hooked 26.6% vs 20.7%</div></div></div>
           <div class="body" style="margin-top:20px;"><p>I only called the AD-02 test once B's lead held for two weeks with its 90% interval above zero. For the hook test, with about 750,000 impressions per version, almost any gap is "significant", so I judged the 6-point size of the gap, not the p-value.</p></div>
           <div class="gallery-grid" style="grid-template-columns:repeat(1,1fr); margin-top:24px;"><div class="g-tile"><div class="g-cover frame" style="padding-top:56.25%"><img src="oatly-chart-ad03.jpg" alt="Line chart of AD-03 rolling cost per search rising past the pause line in week 7" ></div><div class="g-meta">AD-03: the pause rule fires on 16 April (week 7)</div></div></div>
+          <div class="body" style="margin-top:20px;"><p><strong>Why it wore out:</strong> AD-03's frequency climbed from 1.2 to 3.1, so the same small audience kept seeing it. The carousel, running over the same weeks, stayed under 1.9.</p><p><strong>Comparing fairly changed the answer.</strong> A simple split made the result track look far cheaper ($5.90 vs $14.57 per search), but only because it included cheap brand search. Comparing only Meta consideration ads flipped it: how-to $8.96 vs result $9.81. I check that a comparison is like-for-like before trusting it.</p></div>
         </div>
 
         <div class="component" id="meant">
@@ -163,6 +166,12 @@
         <div class="component" id="limits">
           <span class="component-label">09 / Limitations</span>
           <div class="body"><p>All performance data is simulated: the results reflect my assumptions, including the edge I gave message B, so they prove the method, not the creative. The research is a small, hand-collected sample that leans toward espresso hobbyists. A completed store search shows intent, not a purchase. Visuals use stock photography and animation in place of a shoot. The Latte Math price comes from one Target listing on one day.</p><p>With a real budget I'd shoot creator-style video, run a city-based holdout test against retail sales, scale Foam Fixes with paid coffee creators, and test the email 2 variant.</p></div>
+
+        </div>
+
+        <div class="component" id="tools">
+          <span class="component-label">10 / Tools &amp; Method</span>
+          <div class="body"><p><strong>BigQuery SQL:</strong> 9 queries on the 371-row dataset using CTEs, window functions (RANK, LAG, running totals, a 7-day rolling average), a median and 3 saved views that feed the dashboard.</p><p><strong>Data Studio:</strong> a <a href="https://lookerstudio.google.com/reporting/560b2f60-a864-4ee2-82ca-ceec2bcbedc5" target="_blank" rel="noopener">live dashboard</a> with KPI scorecards, calculated fields (cost per search, CTR, hook rate, CPM), a filter by ad and chart titles that state the finding.</p><p><strong>Testing &amp; measurement:</strong> A/B test design, pass/fail rules written before launch, judging the size of a gap rather than just its p-value, and like-for-like comparisons.</p><p><strong>Also:</strong> audience research coding, creative and copy, CRM flow design and media planning.</p></div>
         </div>
 
       </div>
