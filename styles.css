@@ -1762,3 +1762,23 @@ body *{ text-transform:none !important; }
 .more-card p{ font-size:13.5px; line-height:1.5; color:#4F5A70; margin:5px 0 0; }
 @media (max-width:1000px){ .eg-grid.eg-grid-3{ grid-template-columns:1fr 1fr; } }
 @media (max-width:760px){ .eg-grid.eg-grid-3, .more-grid{ grid-template-columns:1fr; } .more-card{ grid-template-columns:104px 1fr; } }
+
+/* =========================================================
+   TWO LANES: analytics.html + creative.html + work.html doors (Dec 2026)
+   ========================================================= */
+.lane-switch{ border-top:1px solid var(--border); }
+.lane-switch .wrap{ display:flex; align-items:center; justify-content:space-between; gap:20px; flex-wrap:wrap; }
+.lane-switch p{ font-family:var(--font-display); font-weight:700; font-size:clamp(18px,2vw,22px); letter-spacing:-.015em; color:#16233F; margin:0; }
+.lane-cta{ display:flex; gap:14px; flex-wrap:wrap; margin-top:44px; }
+.door-grid{ display:grid; grid-template-columns:1fr 1fr; gap:28px; }
+.door{ display:flex; flex-direction:column; text-decoration:none; color:inherit; padding:clamp(26px,3.4vw,44px);
+       border:1px solid var(--border); border-radius:8px; background:#FFFFFF; transition:border-color .2s var(--ease); }
+.door:hover{ border-color:#F0533E; }
+.door:focus-visible{ outline:3px solid #F0533E; outline-offset:4px; }
+.door .eg-cat{ margin-top:0; }
+.door h2{ font-family:var(--font-display); font-weight:800; font-size:clamp(24px,2.8vw,34px); line-height:1.08; letter-spacing:-.03em; color:#16233F; margin:14px 0 0; }
+.door p{ font-size:15.5px; line-height:1.62; color:#4F5A70; margin:14px 0 0; }
+.door-list{ font-size:13.5px; color:#5A6478; margin-top:18px; padding-top:14px; border-top:1px solid var(--border); }
+.door-go{ margin-top:auto; padding-top:26px; font-weight:700; color:#16233F; }
+.door:hover .door-go{ text-decoration:underline; text-underline-offset:4px; }
+@media (max-width:760px){ .door-grid{ grid-template-columns:1fr; } }
