@@ -1782,3 +1782,8 @@ body *{ text-transform:none !important; }
 .door-go{ margin-top:auto; padding-top:26px; font-weight:700; color:#16233F; }
 .door:hover .door-go{ text-decoration:underline; text-underline-offset:4px; }
 @media (max-width:760px){ .door-grid{ grid-template-columns:1fr; } }
+/* tighter rhythm on the two lane pages and the work doors */
+.page-hero + section.work-index, .page-hero + section.work-doors{ padding-top:56px; }
+section.work-index .wrap > .eg-feature:first-child{ margin-top:0; }
+section.more-work{ margin-top:0; }
+section.lane-switch{ padding:56px 0; }
