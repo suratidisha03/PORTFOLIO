@@ -1955,3 +1955,16 @@ section.lane-switch{ padding:56px 0; }
   .me-hero-text .hl{ animation:none; transform:none; }
 }
 .me-stats li{ text-align:center; }
+
+/* phone fixes */
+.edit-split{ display:grid; grid-template-columns:1fr 1fr; gap:var(--s5); align-items:center; }
+@media (max-width:760px){
+  .edit-split{ grid-template-columns:1fr; gap:var(--s4); }
+  .offslides-grid figure:last-child{ grid-column:1 / -1; }
+  .offslides-grid figure:last-child img{ aspect-ratio:16/10; }
+  .wall{ columns:2; column-gap:10px; } .wall-tile{ margin-bottom:10px; }
+}
+
+/* company logos in the experience list */
+.p-mark.logo{ width:64px; height:64px; background:#FFFFFF; border:1px solid var(--border); border-radius:8px; padding:6px; overflow:hidden; }
+.p-mark.logo img{ width:100%; height:100%; object-fit:contain; display:block; }
