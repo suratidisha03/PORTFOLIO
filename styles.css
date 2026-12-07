@@ -1926,3 +1926,11 @@ section.lane-switch{ padding:56px 0; }
 .bx-over{ position:relative; margin-top:auto; padding:26px; background:linear-gradient(180deg,rgba(22,35,63,0) 0%,rgba(22,35,63,.92) 38%); padding-top:90px; }
 .bx-over .bx-k{ color:#F0533E; } .bx-over p{ color:#DCE1EA; }
 @media (max-width:900px){ .bento{ grid-template-columns:1fr; } .bx-wide,.bx-tall{ grid-column:auto; grid-row:auto; } .bx-stats{ grid-template-columns:1fr; } }
+
+/* text-only hero (photo lives on About) */
+.me-hero-text{ padding:96px 0 56px; }
+.me-hero-text .wrap{ display:block; }
+.me-hero-text h1{ font-size:clamp(44px,7vw,96px); line-height:1; letter-spacing:-.045em; max-width:1100px; }
+.me-hero-text .me-lede{ font-size:clamp(18px,1.6vw,21px); max-width:640px; margin-top:28px; }
+.me-hero-text .p-cta{ margin-top:36px; }
+@media (max-width:860px){ .me-hero-text{ padding:56px 0 32px; } }
