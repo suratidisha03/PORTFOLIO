@@ -1934,3 +1934,24 @@ section.lane-switch{ padding:56px 0; }
 .me-hero-text .me-lede{ font-size:clamp(18px,1.6vw,21px); max-width:640px; margin-top:28px; }
 .me-hero-text .p-cta{ margin-top:36px; }
 @media (max-width:860px){ .me-hero-text{ padding:56px 0 32px; } }
+
+/* centered, animated hero */
+.me-hero-text .wrap{ text-align:center; }
+.me-hero-text h1{ margin-left:auto; margin-right:auto; }
+.me-hero-text .me-lede{ margin-left:auto; margin-right:auto; }
+.me-hero-text .p-cta{ justify-content:center; }
+.me-hero-text .hw{ display:inline-block; opacity:0; transform:translateY(.45em); animation:hw-in .7s cubic-bezier(.2,.7,.2,1) forwards; animation-delay:var(--d); }
+.me-hero-text em{ position:relative; display:inline-block; }
+.me-hero-text .hl{ position:absolute; left:0; right:0; bottom:-.08em; height:.08em; background:#F0533E; transform:scaleX(0); transform-origin:left; animation:hl-in .6s ease-out forwards; animation-delay:1.05s; border-radius:2px; }
+.me-hero-text .me-kicker, .me-hero-text .me-lede, .me-hero-text .p-cta{ opacity:0; animation:fade-up .7s ease-out forwards; }
+.me-hero-text .me-kicker{ animation-delay:0s; }
+.me-hero-text .me-lede{ animation-delay:.95s; }
+.me-hero-text .p-cta{ animation-delay:1.15s; }
+@keyframes hw-in{ to{ opacity:1; transform:none; } }
+@keyframes hl-in{ to{ transform:scaleX(1); } }
+@keyframes fade-up{ from{ opacity:0; transform:translateY(12px); } to{ opacity:1; transform:none; } }
+@media (prefers-reduced-motion:reduce){
+  .me-hero-text .hw,.me-hero-text .me-kicker,.me-hero-text .me-lede,.me-hero-text .p-cta{ animation:none; opacity:1; transform:none; }
+  .me-hero-text .hl{ animation:none; transform:none; }
+}
+.me-stats li{ text-align:center; }
