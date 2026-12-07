@@ -1968,3 +1968,12 @@ section.lane-switch{ padding:56px 0; }
 /* company logos in the experience list */
 .p-mark.logo{ width:64px; height:64px; background:#FFFFFF; border:1px solid var(--border); border-radius:8px; padding:6px; overflow:hidden; }
 .p-mark.logo img{ width:100%; height:100%; object-fit:contain; display:block; }
+
+/* iStash campaign creative gallery */
+.ig-h{ font-family:var(--font-display); font-weight:700; font-size:18px; color:#16233F; margin:28px 0 12px; }
+.ig-grid{ display:grid; grid-template-columns:repeat(4,1fr); gap:12px; }
+.ig-grid.ig-3{ grid-template-columns:repeat(3,1fr); }
+.ig-grid figure{ margin:0; }
+.ig-grid img,.ig-grid video{ display:block; width:100%; aspect-ratio:1/1; object-fit:cover; border-radius:6px; border:1px solid var(--border); background:#F3F5F9; }
+.ig-grid figcaption{ font-size:12.5px; color:#5A6478; margin-top:6px; line-height:1.4; }
+@media (max-width:760px){ .ig-grid,.ig-grid.ig-3{ grid-template-columns:1fr 1fr; } }
