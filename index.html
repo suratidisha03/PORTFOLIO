@@ -39,36 +39,31 @@
 
 <main>
 
-  <!-- ============ HERO: headline A/B test ============ -->
-  <section class="abhero" aria-labelledby="hero-title">
+  <!-- ============ HERO ============ -->
+  <section class="me-hero" aria-labelledby="hero-title">
     <div class="wrap">
-      <p class="abhero-who">Disha Surati <span>Marketing analyst in Chicago</span></p>
-      <h1 id="hero-title" class="visually-hidden">Disha Surati, marketing analyst. I make marketing work.</h1>
-      <div class="abtest" data-abtest aria-hidden="true">
-        <div class="ab-row" data-variant="a">
-          <span class="ab-chip">A</span>
-          <span class="ab-line">I make marketing look good.</span>
-          <span class="ab-bar"><span></span></span>
-        </div>
-        <div class="ab-row" data-variant="b">
-          <span class="ab-chip">B</span>
-          <span class="ab-line">I make marketing work.</span>
-          <span class="ab-bar"><span></span></span>
-          <span class="ab-win">Winner</span>
-        </div>
-      </div>
-      <div class="abhero-foot">
-        <p class="abhero-lede">I trained as a designer and moved into marketing analytics. I test creative, segment customers in SQL and CRM tools, and turn what the data says into the next campaign.</p>
+      <div>
+        <p class="me-kicker">Marketing analyst · Chicago</p>
+        <h1 id="hero-title">I find the <em>story</em> in the data, then design what comes next.</h1>
+        <p class="me-lede">Designer turned marketing analyst. I segment customers in SQL, test creative, and turn what the data says into the next campaign.</p>
         <div class="p-cta">
-          <a href="work.html" class="btn-p">See my work</a>
-          <a href="Disha_Surati_Resume.pdf" target="_blank" rel="noopener" class="btn-s">Download resume</a>
-          <button type="button" class="ab-replay" data-ab-replay>Run the test again</button>
+          <a href="analytics.html" class="btn-p">See analytics work</a>
+          <a href="creative.html" class="btn-s">See creative work</a>
         </div>
       </div>
-      <ul class="abhero-proof">
+      <figure class="me-photo" style="margin:0;">
+        <img src="about-photo.jpg" alt="Portrait of Disha Surati">
+        <figcaption class="me-cap"><span>Disha Surati</span><span>MS Marketing Analytics, DePaul</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="me-stats">
+    <div class="wrap">
+      <ul>
         <li><strong>150+</strong> sign-ups in 2 weeks for a fintech startup</li>
         <li><strong>750K+</strong> e-commerce events analyzed in SQL</li>
-        <li><strong>81%</strong> of seats filled for a 20-speaker event</li>
+        <li><strong>65 of 80</strong> seats filled for a 20-speaker event</li>
       </ul>
     </div>
   </section>
@@ -110,6 +105,21 @@
       <div class="lane-cta">
         <a href="analytics.html" class="btn-p">All analytics work</a>
         <a href="creative.html" class="btn-s">See creative &amp; digital work →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ OFF THE SLIDES ============ -->
+  <section class="pad-sm" id="off-the-slides">
+    <div class="wrap">
+      <div class="p-sechead">
+        <h2>Off the slides</h2>
+        <a href="about.html" class="more">More about me ↗</a>
+      </div>
+      <div class="offslides-grid">
+        <figure><img src="behind-work-1.jpg" alt="Talking with a visitor at the iStash booth"><figcaption>Talking with a visitor at the iStash booth</figcaption></figure>
+        <figure><img src="behind-work-2.jpg" alt="Presenting iStash to a student at a campus event"><figcaption>Presenting iStash at a campus event</figcaption></figure>
+        <figure><img src="behind-work-3.jpg" alt="In conversation during a working session"><figcaption>In a working session</figcaption></figure>
       </div>
     </div>
   </section>
@@ -161,17 +171,17 @@
       <div class="p-sechead">
         <span class="p-num">03</span>
         <h2>The Marketing Edit</h2>
-        <a href="marketing-edit.html" class="more" style="color:var(--ivory); border-bottom-color:var(--orange);">Read The Edit ↗</a>
+        <a href="marketing-edit.html" class="more">Read The Edit ↗</a>
       </div>
       <div style="display:grid; grid-template-columns:1fr 1fr; gap:var(--s5); align-items:center;">
         <div>
           <h3 style="font-size:clamp(22px,2.6vw,30px); font-weight:700; letter-spacing:-.025em; line-height:1.2;">Nine published editions on campaigns, culture and consumer behaviour.</h3>
           <p style="margin-top:var(--s3);">An independent newsletter I write and edit, now delivered by email, plus a two-part video series on the rhode and e.l.f. acquisition.</p>
         </div>
-        <a href="https://marketingedit.beehiiv.com/p/black-friday-s-real-result-shows-up-in-january" target="_blank" rel="noopener" style="display:block; text-decoration:none; background:var(--burgundy); border-radius:8px; padding:var(--s5); color:var(--ivory);">
-          <span class="p-eyebrow" style="color:var(--stone);">Latest · Edition 009</span>
-          <h3 style="color:var(--ivory); margin-top:var(--s2); font-size:26px; font-weight:700; letter-spacing:-.025em;">Black Friday's real result shows up in January.</h3>
-          <p style="color:#E8D9DC; margin-top:10px;">Meta's new counting, Google's calling AI and the email that matters most. Read on beehiiv ↗</p>
+        <a href="https://marketingedit.beehiiv.com/p/black-friday-s-real-result-shows-up-in-january" target="_blank" rel="noopener" class="edit-latest">
+          <span class="p-eyebrow">Latest · Edition 009</span>
+          <h3>Black Friday's real result shows up in January.</h3>
+          <p>Meta's new counting, Google's calling AI and the email that matters most. Read on beehiiv ↗</p>
         </a>
       </div>
     </div>
