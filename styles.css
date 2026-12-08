@@ -1992,3 +1992,7 @@ section.lane-switch{ padding:56px 0; }
 .name-list li.pick b, .name-list li.pick span{ color:#FFFFFF; }
 .name-list li.pick em{ font-style:normal; font-size:11px; letter-spacing:.08em; text-transform:uppercase; background:#F0533E; color:#FFFFFF; padding:3px 8px; border-radius:20px; margin-left:8px; vertical-align:middle; }
 @media (max-width:760px){ .name-list{ grid-template-columns:1fr; } }
+.kmg-carousel{ grid-template-columns:repeat(5,1fr); margin:14px 0 26px; }
+.kmg-carousel img{ aspect-ratio:4/5; object-fit:cover; }
+.kmg-carousel figcaption{ font-size:12.5px; }
+@media (max-width:760px){ .kmg-carousel{ grid-template-columns:repeat(2,1fr); } }
