@@ -2015,3 +2015,8 @@ section.lane-switch{ padding:56px 0; }
 .ig-email{ grid-template-columns:1fr 1fr !important; align-items:start; }
 .ig-email img{ aspect-ratio:auto !important; height:auto; object-fit:contain; border:1px solid #DCE1EA; border-radius:6px; }
 @media (max-width:760px){ .ig-email{ grid-template-columns:1fr !important; } }
+.ig-email{ grid-template-columns:repeat(3,1fr) !important; }
+@media (max-width:900px){ .ig-email{ grid-template-columns:1fr 1fr !important; } }
+.eg-grid-2{ grid-template-columns:1fr 1fr !important; }
+@media (max-width:760px){ .eg-grid-2{ grid-template-columns:1fr !important; } }
+.work-index .wall-group .eg-grid, .work-index .a-feature{ margin-top:22px; }
