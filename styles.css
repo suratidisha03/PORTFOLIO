@@ -2020,3 +2020,12 @@ section.lane-switch{ padding:56px 0; }
 .eg-grid-2{ grid-template-columns:1fr 1fr !important; }
 @media (max-width:760px){ .eg-grid-2{ grid-template-columns:1fr !important; } }
 .work-index .wall-group .eg-grid, .work-index .a-feature{ margin-top:22px; }
+.cal-wrap{ overflow-x:auto; margin:14px 0 8px; border:1px solid #DCE1EA; border-radius:8px; background:#FFFFFF; }
+.cal{ width:100%; border-collapse:collapse; font-size:13.5px; min-width:560px; }
+.cal th, .cal td{ padding:9px 10px !important; }
+.cal th{ text-align:left; background:#16233F; color:#FFFFFF; font-weight:600; padding:10px 14px; font-size:13px; }
+.cal td{ padding:10px 14px; border-top:1px solid #DCE1EA; color:#16233F; vertical-align:top; line-height:1.45; }
+.cal td:first-child{ white-space:nowrap; color:#5A6478; }
+.cal td:last-child{ color:#C93421; font-weight:600; }
+.cal tbody tr:nth-child(even) td{ background:#F3F5F9; }
+.cal-more a{ color:#C93421; font-weight:600; }
