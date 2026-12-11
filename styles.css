@@ -2042,3 +2042,6 @@ section.lane-switch{ padding:56px 0; }
 .cr-earlier{ margin-top:34px; font-size:15px; color:#5A6478; }
 .cr-earlier a{ color:#16233F; font-weight:600; text-decoration:underline; text-underline-offset:3px; }
 .kmg-deck img{ aspect-ratio:16/9 !important; object-fit:contain !important; background:#16233F; }
+.ig-deck{ grid-template-columns:1fr 1fr !important; max-width:900px; }
+.ig-deck img{ aspect-ratio:16/9 !important; object-fit:contain !important; background:#0d2b30; }
+@media (max-width:760px){ .ig-deck{ grid-template-columns:1fr !important; } }
